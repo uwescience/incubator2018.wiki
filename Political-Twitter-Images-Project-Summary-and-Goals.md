@@ -19,9 +19,13 @@ We would like, for example, a way to quickly access data in response to sample q
 We do also have secondary objectives that we could potentially begin work on during the incubator. The first is to efficiently collect and incorporate the image annotations from Mechanical Turk. The second is to begin applying existing Computer Vision methods to analyze the collected images (for example, automatically counting the number of people in the image, reading any text on the image, reading facial expressions, etc.). 
 
 # Success Criteria
-The primary measure of success with the creation of a working infrastructure. Currently, we think of this as a two-part process required both back-end and front-end development. For the back-end, we will work to format the existing data and all future data into an appropriate database format. For the front-end, we will build a simple website.    
+The primary measure of success with the creation of a working, easily queryable infrastructure. Currently, we think of this as a two-part process required both back-end and front-end development. For the back-end, we will work to format the existing data and all future data into an appropriate database format. For the front-end, we will build a simple website.    
 
-# Deliverable Schedule
+# Deliverables Schedule
 
-**Weeks 1-2:**  
+We currently have a series of initial deliverable due dates planned:
+
+* On **Tuesday, January 23** we expect to have a front-end (simple website) built. 
+* On **Tuesday, February 6** we expect to have the back-end completed, at least for a subset of the data. 
+* On **Tuesday, February 13** we expect to have the back-end and front-ends connected.   
 
