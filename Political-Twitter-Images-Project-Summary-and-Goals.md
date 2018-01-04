@@ -23,9 +23,10 @@ The primary measure of success with the creation of a working, easily queryable 
 
 # Deliverables Schedule
 
-We currently have a series of initial deliverable due dates planned:
+We currently have a series of initial deliverables due dates planned:
 
-* On **Tuesday, January 23** we expect to have a front-end (simple website) built. 
-* On **Tuesday, February 6** we expect to have the back-end completed, at least for a subset of the data. 
-* On **Tuesday, February 13** we expect to have the back-end and front-ends connected.   
+* On **Tuesday, January 23** we expect to have a front-end (simple website) built. [Week 4]
+* On **Tuesday, February 6** we expect to have the back-end completed, at least for a subset of the data. [Week 6] 
+* On **Tuesday, February 13** we expect to have the back-end and front-ends connected. [Week 7]  
 
+Assuming we meet these deadlines, that will allow us to experiment with Mechanical Turk and some initial analyses for the remaining weeks. 
