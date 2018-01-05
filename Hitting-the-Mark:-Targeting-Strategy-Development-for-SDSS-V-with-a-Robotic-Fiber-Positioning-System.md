@@ -13,8 +13,8 @@ Planning the time-domain, multi-object component of the SDSS-V Survey will be fa
 * interface/visualization 
 
 2. Target Selection Code
-* generation of a sophisticated selection algorithm with predictive/ML component; 
-* instrument parameter consideration [fiber packing, fiber spatial restriction, focal plane system configuration], 
+* generation of a sophisticated selection algorithm with predictive/ML component
+* instrument parameter consideration [fiber packing, fiber spatial restriction, focal plane system configuration] 
 * telescope [infrastructure, maintenance] + site [weather] parameter consideration 
 * observing and survey parameter consideration [SNR, exposure time, selection function, target location/distribution, cadence, target density, time allocation] 
 
