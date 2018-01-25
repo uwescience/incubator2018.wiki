@@ -14,14 +14,20 @@ Over the course of this study, our overall objectives include:
 In this study, the main questions that we aim to answer are as follows: 
 
 • What governs the carbon dynamics of terrestrial ecosystems? And why does the atmospheric CO2 budget vary from year-to-year regionally? 
+
 • Can we project net ecosystem-atmosphere exchange of CO2 into the future? 
+
 • How does the interaction among different land surface properties influence NEE and climate?
 
 # Deliverable Timeline	
 Week 1-2: Identify regions of interest, collect quality-checked data from FluxNet and get ready for processing. 
+
 Week 3-4: Quantify CO2 turbulent flux and diagnose environmental drivers (temperatures, land surface properties, etc) of each flux observation.
+
 Week 5-6: Extract explanatory variables between flux responses and drivers using machine learning techniques.
+
 Week 7-8: Project turbulent exchange grids over the target area based on extracted key drivers in each grid cell. 
+
 Week 9-10: Evaluate the overall predictive capacity and consistency of ML approaches. Prepare for final presentation. 
 
 
